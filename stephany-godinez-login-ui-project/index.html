@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stephany Godinez Login UI Project</title>
+  <style>
+    /* Full-page background and center using Flexbox */
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(to right, #2d3436, #636e72);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Login Box */
+    .login-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-width: 320px;
+      min-height: 320px;
+      padding: 30px;
+      background-color: rgba(255, 255, 255, 0.95);
+      border-radius: 20px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    .login-box h2 {
+      margin-bottom: 20px;
+      color: #2d3436;
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      border: 2px solid #dfe6e9;
+      border-radius: 10px;
+      font-size: 16px;
+      transition: border 0.3s ease;
+    }
+
+    .login-box input:focus {
+      border-color: #6c5ce7;
+      outline: none;
+    }
+
+    .login-box button {
+      width: 100%;
+      padding: 14px;
+      background-color: #6c5ce7;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      margin-top: 10px;
+    }
+
+    .login-box button:hover {
+      background-color: #00cec9;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-box">
+    <h2>Come On Through</h2>
+    <input type="text" placeholder="Username" required />
+    <input type="password" placeholder="Password" required />
+    <button>Let's Get It</button>
+  </div>
+</body>
+</html>
